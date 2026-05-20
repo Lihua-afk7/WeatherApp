@@ -5,7 +5,7 @@ from collections import defaultdict
 
 app = Flask(__name__)
 
-API_KEY = "100b08cee5c359dcc07430432a11c74e"
+API_KEY = "YOUR API KEY HERE"
 BASE    = "https://api.openweathermap.org/data/2.5"
 
 def get_weather(city):
